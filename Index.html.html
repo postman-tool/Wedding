@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vijayendran ❤ Rajmeena | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta name="description" content="Wedding invitation for Vijayendran & Rajmeena. Ceremonies on 28, 29 & 30 August 2025." />
+  <style>
+    :root{
+      --bg: #fff8fb;
+      --primary: #d9467b; /* rose */
+      --primary-600: #b53363;
+      --accent: #ffd166; /* warm gold */
+      --ink: #2d2a32;
+      --muted: #6b6b6b;
+      --card: #ffffff;
+      --ring: rgba(217,70,123,.25);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Poppins", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--ink);
+      background:
+        radial-gradient(60rem 60rem at -10% -10%, #ffe3ee 0%, transparent 50%),
+        radial-gradient(60rem 60rem at 110% 10%, #ffe9c8 0%, transparent 45%),
+        var(--bg);
+    }
+
+    /* Decorative corner florals */
+    .corner{position:fixed;z-index:-1;opacity:.25}
+    .corner svg{width:28vmin;height:28vmin}
+    .corner.tl{top:0;left:0;transform:rotate(0deg)}
+    .corner.br{bottom:0;right:0;transform:rotate(180deg)}
+
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    .hero{
+      position:relative;
+      margin:32px auto 12px;
+      background:linear-gradient(135deg, #ffffffcc, #fff9ffcc);
+      backdrop-filter: blur(6px);
+      border:1px solid #fff;
+      border-radius:28px;
+      box-shadow:0 20px 60px -20px rgba(217,70,123,.25);
+      overflow:hidden;
+    }
+    .hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:40px 28px}
+    .hero-badge{display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border-radius:999px;background:#fff;box-shadow:0 6px 20px -10px rgba(0,0,0,.25);border:1px solid rgba(0,0,0,.05);font-weight:600;color:var(--primary-600);font-size:.9rem}
+    .names{font-family:"Great Vibes", cursive; font-size:clamp(42px, 6.2vw, 96px); line-height:1; margin:12px 0 4px; color:var(--primary-600); text-align:left}
+    .amp{letter-spacing:.05em}
+    .subhead{font-family:"Playfair Display", serif; font-weight:600; font-size:clamp(18px,2.4vw,28px); margin:6px 0 18px}
+    .details{display:flex;flex-wrap:wrap;gap:14px 18px;color:var(--muted)}
+    .pill{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,.06);box-shadow:0 6px 24px -16px rgba(0,0,0,.25)}
+    .pill svg{width:18px;height:18px}
+
+    .hero-right{position:relative}
+    .ring{position:absolute;inset:auto -30px -30px auto;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle at 30% 30%, #ffd6e6 0%, #fff 40%, transparent 60%);filter:blur(8px);opacity:.8}
+    .photo{
+      aspect-ratio:4/5; border-radius:24px; background:linear-gradient(135deg,#ffe6ef,#fff9f1);
+      border:1px dashed rgba(0,0,0,.08); display:grid; place-items:center; font-family:"Playfair Display",serif; color:#b2778b; text-align:center; padding:20px
+    }
+
+    .cta-row{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{appearance:none;border:0;cursor:pointer;padding:12px 18px;border-radius:16px;font-weight:600;transition:transform .07s ease, box-shadow .2s ease; box-shadow:0 10px 30px -12px rgba(217,70,123,.45)}
+    .btn-primary{background:var(--primary);color:#fff}
+    .btn-outline{background:#fff;color:var(--primary-600);border:1px solid var(--ring)}
+    .btn:hover{transform:translateY(-1px)}
+
+    /* Countdown */
+    .countdown{display:grid;grid-template-columns:repeat(4, minmax(70px, 1fr)); gap:14px; margin-top:22px}
+    .unit{background:var(--card);border:1px solid rgba(0,0,0,.06);border-radius:18px;text-align:center;padding:14px 10px;box-shadow:0 8px 26px -18px rgba(0,0,0,.4)}
+    .num{font-family:"Playfair Display",serif;font-size:clamp(28px,4.6vw,44px);font-weight:700;color:var(--primary-600)}
+    .lab{font-size:.8rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+
+    /* Sections */
+    section{margin:28px auto}
+    .section-title{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(22px,3.2vw,34px);margin:0 0 14px}
+    .grid{display:grid;gap:16px}
+    .grid.cards{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+
+    .card{background:var(--card);border:1px solid rgba(0,0,0,.06);border-radius:22px;padding:18px;box-shadow:0 14px 40px -24px rgba(0,0,0,.45)}
+    .card h3{margin:2px 0 8px;font-family:"Playfair Display",serif}
+    .kicker{font-size:.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+
+    .timeline{position:relative;padding-left:14px}
+    .timeline:before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:linear-gradient(#ffd6e6, #ffd166)}
+    .t-item{position:relative;padding-left:22px;margin:12px 0}
+    .t-item:before{content:"";position:absolute;left:-2px;top:.6rem;width:12px;height:12px;border-radius:50%;background:var(--primary)}
+
+    .venues .map-link{display:inline-flex;gap:8px;align-items:center;margin-top:8px;font-weight:600;color:var(--primary-600);text-decoration:none}
+    .venues .map-link:hover{text-decoration:underline}
+
+    .rsvp{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+
+    footer{margin:30px auto 16px;text-align:center;color:var(--muted)}
+
+    /* Floating hearts */
+    .hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+    .heart{position:absolute;opacity:.06;animation:floatUp linear forwards}
+    @keyframes floatUp{from{transform:translateY(100vh) scale(.6);opacity:.06} to{transform:translateY(-10vh) scale(1);opacity:0}}
+
+    /* Print */
+    @media print{
+      .btn,.hearts,.corner{display:none!important}
+      body{background:#fff}
+      .hero{box-shadow:none}
+    }
+
+    @media (max-width: 900px){
+      .hero-inner{grid-template-columns:1fr;gap:8px}
+      .photo{order:-1}
+    }
+  </style>
+</head>
+<body>
+  <!-- Decorative corners -->
+  <div class="corner tl" aria-hidden="true">
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M5 95 C 30 80, 50 60, 60 35 S 92 5, 95 5" stroke="#d9467b" stroke-opacity=".35" stroke-width="3" fill="none"/>
+      <circle cx="60" cy="35" r="3" fill="#ffd166"/>
+      <circle cx="30" cy="80" r="2" fill="#ffd166"/>
+    </svg>
+  </div>
+  <div class="corner br" aria-hidden="true">
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M5 95 C 30 80, 50 60, 60 35 S 92 5, 95 5" stroke="#d9467b" stroke-opacity=".35" stroke-width="3" fill="none"/>
+      <circle cx="60" cy="35" r="3" fill="#ffd166"/>
+      <circle cx="30" cy="80" r="2" fill="#ffd166"/>
+    </svg>
+  </div>
+
+  <!-- Floating hearts canvas -->
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="hero-badge" aria-label="Wedding Invitation">
+            💌 Wedding Invitation
+          </span>
+          <h1 class="names" aria-label="Couple names">
+            Vijayendran <span class="amp">&</span> Rajmeena
+          </h1>
+          <p class="subhead">Together with their families</p>
+          <div class="details">
+            <div class="pill" title="Date">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              <span>29 August 2025</span>
+            </div>
+            <div class="pill" title="Time">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Wedding: 6:00 – 7:30 AM</span>
+            </div>
+            <div class="pill" title="Venue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Keezhmaruvathur — Sri Chakra Thirumana Mandabam</span>
+            </div>
+          </div>
+
+          <div class="countdown" aria-label="Countdown to the wedding">
+            <div class="unit"><div class="num" id="dd">–</div><div class="lab">Days</div></div>
+            <div class="unit"><div class="num" id="hh">–</div><div class="lab">Hours</div></div>
+            <div class="unit"><div class="num" id="mm">–</div><div class="lab">Minutes</div></div>
+            <div class="unit"><div class="num" id="ss">–</div><div class="lab">Seconds</div></div>
+          </div>
+
+          <div class="cta-row">
+            <button class="btn btn-primary" id="addCalendar">Add to Calendar</button>
+            <button class="btn btn-outline" id="shareBtn">Share Invite</button>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="photo" role="img" aria-label="Invitation motif">
+            <div>
+              <div style="font-family:'Great Vibes',cursive;font-size:38px;color:#d9467b">You're Invited</div>
+              <div style="margin-top:8px">to celebrate the union of</div>
+              <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:22px;margin-top:10px">Vijayendran & Rajmeena</div>
+            </div>
+          </div>
+          <div class="ring" aria-hidden="true"></div>
+        </div>
+      </div>
+    </header>
+
+    <section aria-labelledby="events-title">
+      <h2 id="events-title" class="section-title">Ceremony & Receptions</h2>
+      <div class="grid cards">
+        <article class="card">
+          <div class="kicker">Reception</div>
+          <h3>Thursday, 28 August 2025</h3>
+          <p style="margin:.4rem 0 0">Evening 6:30 PM</p>
+        </article>
+        <article class="card">
+          <div class="kicker">Wedding</div>
+          <h3>Friday, 29 August 2025</h3>
+          <p style="margin:.4rem 0">Morning 6:00 – 7:30</p>
+          <p style="margin:.2rem 0 0">Sri Chakra Thirumana Mandabam, Keezhmaruvathur</p>
+        </article>
+        <article class="card">
+          <div class="kicker">Reception</div>
+          <h3>Saturday, 30 August 2025</h3>
+          <p style="margin:.4rem 0">Evening 5:30 PM</p>
+          <p style="margin:.2rem 0 0">Dhanalakshmi Mandabam, Pappakudi</p>
+        </article>
+      </div>
+
+      <div class="timeline card" style="margin-top:16px">
+        <div class="t-item">
+          <strong>6:00 AM</strong> — Muhurtham begins
+        </div>
+        <div class="t-item">
+          <strong>7:30 AM</strong> — Blessings & Photographs
+        </div>
+        <div class="t-item">
+          <strong>8:00 AM</strong> — Breakfast & Send-off
+        </div>
+      </div>
+    </section>
+
+    <section class="venues" aria-labelledby="venue-title">
+      <h2 id="venue-title" class="section-title">Venues & Maps</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Sri Chakra Thirumana Mandabam</h3>
+          <p>Keezhmaruvathur</p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sri+Chakra+Thirumana+Mandabam+Keezhmaruvathur">🗺️ Open in Google Maps</a>
+        </article>
+        <article class="card">
+          <h3>Dhanalakshmi Mandabam</h3>
+          <p>Pappakudi</p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dhanalakshmi+Mandabam+Pappakudi">🗺️ Open in Google Maps</a>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="rsvp-title">
+      <h2 id="rsvp-title" class="section-title">RSVP & Wishes</h2>
+      <div class="card rsvp">
+        <p>We’d love to know you’re coming! Send your wishes or confirm attendance.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:?subject=RSVP%20-%20Vijayendran%20%26%20Rajmeena%20Wedding&body=Dear%20Vijayendran%20and%20Rajmeena%2C%0D%0A%0D%0AWe%27re%20delighted%20to%20confirm%20our%20attendance.%0D%0A%0D%0AWith%20love%2C%0D%0A">Send RSVP Email</a>
+          <button class="btn btn-outline" onclick="window.print()">Print Invite</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>With love, <strong>The Families of Vijayendran & Rajmeena</strong></div>
+      <div style="margin-top:6px">#VijayWedsMeena • August 2025</div>
+    </footer>
+  </main>
+
+  <script>
+    // Countdown to 29 Aug 2025, 6:00 AM IST (which is 00:30 UTC)
+    const target = new Date('2025-08-29T00:30:00Z').getTime();
+    const dd = document.getElementById('dd');
+    const hh = document.getElementById('hh');
+    const mm = document.getElementById('mm');
+    const ss = document.getElementById('ss');
+
+    function tick(){
+      const now = Date.now();
+      let diff = Math.max(0, target - now);
+      const days = Math.floor(diff / (1000*60*60*24)); diff -= days*(1000*60*60*24);
+      const hours = Math.floor(diff / (1000*60*60)); diff -= hours*(1000*60*60);
+      const mins = Math.floor(diff / (1000*60)); diff -= mins*(1000*60);
+      const secs = Math.floor(diff / 1000);
+      dd.textContent = String(days);
+      hh.textContent = String(hours).padStart(2,'0');
+      mm.textContent = String(mins).padStart(2,'0');
+      ss.textContent = String(secs).padStart(2,'0');
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    // Add to Calendar (.ics)
+    document.getElementById('addCalendar').addEventListener('click', () => {
+      // Wedding main event 6:00–7:30 AM IST (00:30–02:00 UTC)
+      const ics = `BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//VijayRaj Wedding//EN\nCALSCALE:GREGORIAN\nMETHOD:PUBLISH\nBEGIN:VEVENT\nUID:${Date.now()}@vijayraj.wed\nDTSTAMP:${toICS(new Date())}\nDTSTART:20250829T003000Z\nDTEND:20250829T020000Z\nSUMMARY:Wedding — Vijayendran & Rajmeena\nLOCATION:Sri Chakra Thirumana Mandabam, Keezhmaruvathur\nDESCRIPTION:Wedding of Vijayendran & Rajmeena.\nEND:VEVENT\nBEGIN:VEVENT\nDTSTART:20250828T130000Z\nDTEND:20250828T150000Z\nSUMMARY:Reception — 28 Aug 2025 (6:30 PM)\nDESCRIPTION:Reception for family and friends.\nEND:VEVENT\nBEGIN:VEVENT\nDTSTART:20250830T120000Z\nDTEND:20250830T140000Z\nSUMMARY:Reception — Dhanalakshmi Mandabam, Pappakudi (5:30 PM)\nLOCATION:Dhanalakshmi Mandabam, Pappakudi\nDESCRIPTION:Reception for family and friends.\nEND:VEVENT\nEND:VCALENDAR`;
+
+      const blob = new Blob([ics], {type:'text/calendar'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'Vijayendran_Rajmeena_Wedding.ics';
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    function toICS(d){
+      const pad = (n)=> String(n).padStart(2,'0');
+      return (
+        d.getUTCFullYear()+
+        pad(d.getUTCMonth()+1)+
+        pad(d.getUTCDate())+'T'+
+        pad(d.getUTCHours())+
+        pad(d.getUTCMinutes())+
+        pad(d.getUTCSeconds())+'Z'
+      );
+    }
+
+    // Share API
+    const shareBtn = document.getElementById('shareBtn');
+    shareBtn.addEventListener('click', async () => {
+      const shareData = {
+        title: 'Wedding Invitation — Vijayendran & Rajmeena',
+        text: 'Join us on 29 Aug 2025 (6–7:30 AM) at Sri Chakra Thirumana Mandabam, Keezhmaruvathur! Receptions on 28 Aug (6:30 PM) and 30 Aug (5:30 PM, Dhanalakshmi Mandabam, Pappakudi).',
+        url: location.href
+      };
+      try{
+        if(navigator.share){ await navigator.share(shareData); }
+        else{
+          await navigator.clipboard.writeText(shareData.title+"\n"+shareData.text+"\n"+shareData.url);
+          shareBtn.textContent = 'Link Copied!';
+          setTimeout(()=> shareBtn.textContent='Share Invite', 1800);
+        }
+      }catch(e){ console.log(e); }
+    });
+
+    // Floating hearts generator
+    const hearts = document.getElementById('hearts');
+    const makeHeart = () => {
+      const el = document.createElement('div');
+      el.className = 'heart';
+      el.textContent = '❤';
+      const size = Math.random()*24 + 12; // 12–36px
+      el.style.left = Math.random()*100 + 'vw';
+      el.style.fontSize = size + 'px';
+      el.style.animationDuration = (8 + Math.random()*10) + 's';
+      el.style.animationDelay = Math.random()*3 + 's';
+      hearts.appendChild(el);
+      setTimeout(()=> el.remove(), 20000);
+    };
+    for(let i=0;i<24;i++) makeHeart();
+    setInterval(makeHeart, 1600);
+  </script>
+</body>
+</html>
